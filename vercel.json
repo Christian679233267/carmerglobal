@@ -1,0 +1,18 @@
+{
+  "routes": [
+    { "src": "/admin", "dest": "/admin.html" },
+    { "src": "/operations", "dest": "/operations.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ]
+}
